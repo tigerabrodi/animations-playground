@@ -1,11 +1,13 @@
 import { useState } from "react";
 import { AnimationContainer } from "./AnimationContainer";
+import { AddStars } from "./animations/AddStars";
 import { BouncingBall } from "./animations/BouncingBall";
 import { LikeButton } from "./animations/LikeButton";
 import { PulsingRing } from "./animations/PulsingRing";
 import { SpinningSquare } from "./animations/SpinningSquare";
 
 const tabs = [
+  { label: "Add Stars", component: AddStars },
   { label: "Like Button", component: LikeButton },
   { label: "Bouncing Ball", component: BouncingBall },
   { label: "Pulsing Ring", component: PulsingRing },
