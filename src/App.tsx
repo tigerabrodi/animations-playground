@@ -4,9 +4,11 @@ import { AddStars } from "./animations/AddStars";
 import { BouncingBall } from "./animations/BouncingBall";
 import { LikeButton } from "./animations/LikeButton";
 import { PulsingRing } from "./animations/PulsingRing";
+import { ShimmerButton } from "./animations/ShimmerButton";
 import { SpinningSquare } from "./animations/SpinningSquare";
 
 const tabs = [
+  { label: "Shimmer Button", component: ShimmerButton },
   { label: "Add Stars", component: AddStars },
   { label: "Like Button", component: LikeButton },
   { label: "Bouncing Ball", component: BouncingBall },
