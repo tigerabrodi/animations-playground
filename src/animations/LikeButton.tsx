@@ -1,6 +1,7 @@
 import { useCallback, useState } from "react";
 import { random } from "../utils/random";
 import { range } from "../utils/range";
+import "./LikeButton.css";
 
 const FADE_DURATION = 1000;
 
